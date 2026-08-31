@@ -4,7 +4,7 @@ A full-stack developer collaboration platform for discovering projects,
 finding collaborators, communicating in real time, and tracking project
 progress.
 
-**Live Demo:** https://projectbuddy-dzn3.onrender.com
+**Live Demo:** https://taskpilot-dzn3.onrender.com
 
 **GitHub:** https://github.com/matrixtropper42/TaskPilot
 

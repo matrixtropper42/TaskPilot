@@ -92,7 +92,7 @@ export function Home({ navigate }: HomeProps) {
             Find your next <span className="text-indigo-200">collaboration</span> partner.
           </h1>
           <p className="text-indigo-100 text-lg mb-8 opacity-90">
-            Project Buddy is the marketplace for developers, designers, and creators to build together.
+            TaskPilot is the marketplace for developers, designers, and creators to build together.
           </p>
           <div className="flex flex-wrap gap-4">
             <button 

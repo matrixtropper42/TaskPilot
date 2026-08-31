@@ -19,7 +19,7 @@ export function Navbar({ navigate, currentPage }: NavbarProps) {
               className="flex items-center gap-2 text-indigo-600 font-bold text-xl hover:opacity-80 transition-opacity"
             >
               <Layout className="w-8 h-8" />
-              <span>Project Buddy</span>
+              <span>TaskPilot</span>
             </button>
           </div>
 

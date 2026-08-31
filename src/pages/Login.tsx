@@ -34,7 +34,7 @@ export function Login() {
             <Layout className="w-12 h-12" />
           </div>
           <div>
-            <h1 className="text-4xl font-black text-slate-900 tracking-tight">Project Buddy</h1>
+            <h1 className="text-4xl font-black text-slate-900 tracking-tight">TaskPilot</h1>
             <p className="text-slate-500 mt-2 font-medium">Build something amazing together.</p>
           </div>
         </div>
@@ -106,7 +106,7 @@ export function Login() {
       </div>
       
       <div className="mt-8 text-slate-400 text-sm font-medium">
-        © 2026 Project Buddy • Built for Creators
+        © 2026 TaskPilot • Built for Creators
       </div>
     </div>
   );
