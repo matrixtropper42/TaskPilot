@@ -233,7 +233,7 @@ export function CreateProject({ navigate }: CreateProjectProps) {
                           const res = await fetch(`https://nominatim.openstreetmap.org/reverse?format=json&lat=${coarseLat}&lon=${coarseLng}&zoom=10`, {
                             headers: {
                               'Accept-Language': 'en',
-                              'User-Agent': 'Project-Buddy-Developer'
+                              'User-Agent': 'TaskPilot-Developer'
                             }
                           });
                           const data = await res.json();

@@ -41,7 +41,7 @@ async function startServer() {
   setupSocket(io);
 
   // MongoDB Connection
-  const MONGODB_URI = process.env.MONGODB_URI || 'mongodb://localhost:27017/project-buddy';
+  const MONGODB_URI = process.env.MONGODB_URI || 'mongodb://localhost:27017/taskpilot';
   mongoose.connect(MONGODB_URI)
     .then(() => console.log('Connected to MongoDB'))
     .catch(error => console.error('MongoDB connection error:', error));
