@@ -21,7 +21,7 @@ dotenv.config();
 
 async function startServer() {
   const app = express();
-  const PORT = 3000;
+  const PORT = Number(process.env.PORT) || 3000;
   
   // Trust proxy for rate limiter to identify client IP addresses correctly on Render
   app.set('trust proxy', 1);
@@ -48,6 +48,11 @@ async function startServer() {
 
   app.use(cors());
   app.use(express.json());
+
+  // Health Check Route
+  app.get('/api/health', (_req, res) => {
+    res.status(200).json({ status: 'ok' });
+  });
 
   // API Routes
   app.use('/api/auth', authRoutes);
