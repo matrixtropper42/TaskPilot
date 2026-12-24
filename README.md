@@ -176,17 +176,11 @@ while maintaining a smooth user experience.
 
 ## Screenshots
 
-![](README_assets/dashboard.png)
+<img width="677" height="851" alt="image" src="https://github.com/user-attachments/assets/4352e436-30a6-47dd-a140-66539da7863c" />
+<img width="1787" height="796" alt="image" src="https://github.com/user-attachments/assets/53c9e41a-cdec-43e7-b9ab-f18b6969c015" /> 
+<img width="1847" height="890" alt="image" src="https://github.com/user-attachments/assets/f6cb89b7-6b0e-4b3d-8792-7974b7e92c79" />
 
-![](README_assets/project.png)
 
-![](README_assets/create-project.png)
-
-![](README_assets/chat.png)
-
-![](README_assets/heatmap.png)
-
-![](README_assets/profile.png)
 
 ## Tech Stack
 
